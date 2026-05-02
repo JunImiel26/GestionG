@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SistemaAcademico.Application/GestionG.Application.csproj" />
+  <Project Path="SistemaAcademico.Domain/GestionG.Domain.csproj" />
+  <Project Path="SistemaAcademico.Infrastucture/GestionG.Infrastucture.csproj" />
+  <Project Path="SistemaAcademico/GestionG.Api.csproj" />
+</Solution>
